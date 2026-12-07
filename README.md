@@ -1,191 +1,57 @@
-# 🚀 Java Learning Journey (AI-Assisted)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="Java Fundamentals: a terminal prints a Floyd triangle.">
+  </picture>
+</p>
 
-> 📘 From Java Basics to Spring Boot & DSA  
-> 🤖 Learning Java with the help of AI + Hands-on Coding  
-> 🤝 Built for Beginners, Freshers & Friends
+Beginner Java practice written while learning with AI help: day-by-day class exercises and a loops set that grows from level 1 to level 4. Every file has its own `main` method.
 
----
+![Java](https://img.shields.io/badge/Java-262335?logo=openjdk&logoColor=FF8FAB)
+![Files](https://img.shields.io/badge/exercises-44_files-262335?labelColor=262335&color=A0E7E5)
 
-## 🌟 About This Repository
+## What is here
 
-Welcome to **Java Fundamentals** 👋  
-This repository represents my **learning journey in Java**, where I explore concepts step by step and **share clean code + resources** with friends.
+| Folder | Files | Exercises |
+|---|---|---|
+| `dailyclass` | 10 | Primitives, arithmetic and operators, reading input with `Scanner`, student score, product price with and without membership (`if` and `switch`), employee salary from CTC, a clothing shop |
+| `loops/level1` | 10 | Print 1 to N and N to 1, odd and even numbers, sums, multiplication table, count and print digits |
+| `loops/level2` | 10 | Armstrong number, palindrome, prime checks, reverse a number, digit sums and products, largest and smallest digit |
+| `loops/level3` | 10 | Factors, factorial, Fibonacci, GCD and LCM, Harshad, spy, strong and perfect numbers |
+| `loops/level4` | 3 | Digit-sum puzzles, including repeating until one digit remains |
+| `loops/patterns` | 1 | Floyd's triangle |
 
-The focus is on:
-- 🧠 Concept clarity
-- ✍️ Hands-on coding
-- 🎯 Interview preparation
-- 🔁 Continuous improvement using AI feedback
+## Run an exercise
 
----
+You need JDK 21 or newer. Everything compiles together:
 
-## 🗺️ Learning Roadmap
+```bash
+git clone https://github.com/Nayeemshaik29/java-fundamentals.git
+cd java-fundamentals
+javac -d out $(find src -name '*.java')
+java -cp out com.java.loops.patterns.FloydsTriangle     # asks for the number of rows
+java -cp out com.java.dailyclass.Primitives
+```
 
-### 🟢 1. Java Basics
-- 📌 Introduction to Java
-- ⚙️ JDK, JRE, JVM
-- 🔢 Variables & Data Types
-- ⌨️ Input / Output
-- ➗ Operators
+Most exercises read input with `Scanner`, so run them in a terminal.
 
----
+## Roadmap
 
-### 🟡 2. Conditional Statements
-- 🔀 `if`, `if-else`
-- 🧱 `else-if` ladder
-- 🔁 `switch-case`
-- 🌍 Real-world examples
+The plan for this repository, in order. The first three are in the code now.
 
----
+| Topic | Status |
+|---|---|
+| Java basics: variables, input and output, operators | In the repo |
+| Conditional statements: `if`, `else if`, `switch` | In the repo |
+| Loops, level by level, and patterns | In the repo |
+| OOP | Started in [object-oriented-programming](https://github.com/Nayeemshaik29/object-oriented-programming) and [Demo](https://github.com/Nayeemshaik29/Demo) |
+| Core and advanced Java, JDBC, Hibernate | Planned |
+| Spring and Spring Boot | See [SpringBootLearn](https://github.com/Nayeemshaik29/SpringBootLearn) |
+| MySQL | Planned |
+| Data structures and algorithms | See [Interview-DSA-Playbook](https://github.com/Nayeemshaik29/Interview-DSA-Playbook) and [DSA_BLIND_75](https://github.com/Nayeemshaik29/DSA_BLIND_75) |
 
-### 🔵 3. Loops (Level-wise)
-- 🔁 `for` loop
-- ♻️ `while` loop
-- 🔂 `do-while` loop
-- 🧩 Nested loops
-- 🎨 Pattern programs
-- 🧠 Logic-building questions
+## Author
 
----
-
-### 🟣 4. OOPS (Object-Oriented Programming)
-- 🏗️ Class & Object
-- 🧱 Constructors
-- 🧬 Inheritance
-- 🎭 Polymorphism
-- 🧩 Abstraction
-- 🔒 Encapsulation
-- 👉 `this` & `super`
-- 🔌 Interfaces vs Abstract Classes
-
----
-
-### 🔴 5. Core Java Concepts
-- 🧵 Strings & StringBuilder
-- 📦 Arrays
-- 🗂️ Collections Framework
-- ⚠️ Exception Handling
-- 🧵 Multithreading
-- 📁 File Handling
-- 🎁 Wrapper Classes
-
----
-
-### 🟠 6. Advanced Java
-- 🧠 JVM Internals (Basics)
-- 💾 Memory Management
-- 🗑️ Garbage Collection
-- 🏛️ Design basics
-- 🧼 Best coding practices
-
----
-
-### 🟤 7. JDBC
-- 🔌 JDBC Architecture
-- 🗄️ Java + MySQL Connection
-- ✏️ CRUD Operations
-- 🛡️ PreparedStatement
-- ⚠️ Exception handling in DB
-
----
-
-### 🔷 8. Hibernate
-- 🧬 ORM Concepts
-- 🏷️ Entity Mapping
-- 🧾 Annotations
-- 🧠 HQL
-- 🔗 Relationships (OneToOne, OneToMany, etc.)
-- 🌍 Real-time examples
-
----
-
-### 🔶 9. Spring Framework
-- 🌱 Spring Core
-- 🔁 Dependency Injection (DI)
-- 🔄 Inversion of Control (IOC)
-- 🧠 Bean Lifecycle
-- 🏷️ Spring Annotations
-
----
-
-### 🔥 10. Spring Boot
-- 🚀 Spring Boot Basics
-- 🌐 REST APIs
-- 🧩 Microservices Introduction
-- ⚠️ Global Exception Handling
-- ✅ Validation
-- 📜 Logging
-- 🏗️ Production-ready backend structure
-
----
-
-### 🟫 11. MySQL
-- 🗄️ Database fundamentals
-- 🧱 Tables & Relationships
-- 🔗 Joins
-- ⚡ Indexes
-- 🔌 Integration with Java & Spring Boot
-
----
-
-### 🟪 12. Data Structures & Algorithms (DSA)
-- 📦 Arrays
-- 🧵 Strings
-- 🔁 Recursion
-- 🔍 Searching & Sorting
-- 🧠 Problem-solving
-- 🎯 Interview-focused questions
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Usage |
-|----------|------|
-| ☕ Java | Core Language |
-| 🌱 Spring | Backend Framework |
-| 🚀 Spring Boot | REST APIs & Microservices |
-| 🧬 Hibernate | ORM |
-| 🗄️ MySQL | Database |
-| 🧰 Git & GitHub | Version Control |
-| 🤖 AI Tools | Learning & Code Review |
-
----
-
-## 🎯 Who Is This For?
-
-✔ 👶 Java Beginners  
-✔ 🎓 College Students  
-✔ 🧑‍💻 Freshers  
-✔ 🔁 Developers revising Java  
-✔ 💼 Interview Preparation  
-
----
-
-## 🤝 How to Use This Repo
-
-- 🍴 Fork this repository
-- 📥 Clone and practice locally
-- 👥 Share with friends
-- 💡 Improve & contribute
-
----
-
-## 📌 Disclaimer
-
-This repository is part of my **learning journey** 📈  
-Content is written in **simple English** to help beginners understand easily.
-
----
-
-## ⭐ Support
-
-If this repository helps you:
-- ⭐ Star the repo
-- 🔗 Share it with friends
-- 💬 Give feedback
-
----
-
-### 💻 Happy Coding!  
-**Let’s master Java together 🚀**
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
