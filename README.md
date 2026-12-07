@@ -54,4 +54,4 @@ The plan for this repository, in order. The first three are in the code now.
 ## Author
 
 **Shaik Nayeem Basha**, Associate Software Engineer.
-[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/nayeem-shaik29/)
